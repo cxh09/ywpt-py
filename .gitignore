@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+
+# PyInstaller 产物
+build/
+dist/
+ywpt.spec
+
+# Playwright 浏览器(巨大,装到本机别提交)
+Chromium/
+
+# 运行时临时文件
+captcha.png
+target_page.html
+m3u8_urls.txt
+debug.log
+
+# PowerShell 临时脚本
+playwright_env.ps1
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志
+*.log
